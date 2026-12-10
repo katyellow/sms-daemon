@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/sms-screenshot-example.png" width="600" alt="Example SMS alert">
+</p>
+
 # Maximize fresh air & save on cooling costs in your home
 
 Have you ever gone outside on a beautiful late-summer evening only to realize it's cooler and less-humid *outside* than it is inside your house?
